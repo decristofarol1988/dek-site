@@ -1,0 +1,49 @@
+{
+  "site_title": "DEK — House · Techno · Tribal",
+  "menu": [
+    { "id": "home", "label": "Home", "enabled": true, "url": "" },
+    { "id": "musica", "label": "Musica", "enabled": true, "url": "" },
+    { "id": "bio", "label": "Bio", "enabled": true, "url": "" },
+    { "id": "contatti", "label": "Contatti", "enabled": false, "url": "" }
+  ],
+  "labels": {
+    "standby": "Standby",
+    "playing": "Playing",
+    "player_empty_title": "Seleziona una traccia",
+    "player_empty_sub": "Pronto all'ascolto",
+    "catalog_kicker": "CATALOGO COMPLETO",
+    "catalog_title": "Musica",
+    "catalog_all": "Tutte",
+    "search_placeholder": "Cerca traccia o BPM...",
+    "track_singular": "traccia",
+    "track_plural": "tracce",
+    "no_bpm": "STUDIO",
+    "empty_tracks": "Nessuna traccia disponibile.",
+    "empty_filter": "Nessuna traccia corrisponde ai filtri selezionati.",
+    "bio_kicker": "IDENTITÀ",
+    "contact_kicker": "RETE & CANALI",
+    "empty_socials": "Aggiungi email e link social direttamente dal pannello /admin quando vuoi."
+  },
+  "bio_title": "Il Progetto",
+  "bio_lead": "Un laboratorio sonoro dove rigore digitale e ritmo tribale si fondono in architetture essenziali.",
+  "bio_body": "DEK è un progetto di ricerca e produzione elettronica nato in studio, dedicato alle sonorità House, Techno e Tribal. Ritmi ipnotici, strutture pulite e un'estetica metallica si incontrano in tracce costruite senza fronzoli, pensate per chi cerca energia e dettaglio. Ogni uscita nasce dalla sperimentazione digitale e dalla cura per il groove.",
+  "stats": [
+    { "label": "Direzione", "value": "House / Techno / Tribal" },
+    { "label": "Identità", "value": "Silver & Carbon" },
+    { "label": "Produzione", "value": "Digital Studio Lab" }
+  ],
+  "contact_title": "Contatti",
+  "contact_text": "Per collaborazioni, feedback o informazioni sulle uscite del progetto DEK, utilizza i canali ufficiali.",
+  "email": "",
+  "socials": {
+    "suno": "",
+    "youtube": "",
+    "instagram": "",
+    "tiktok": "",
+    "soundcloud": "",
+    "spotify": ""
+  },
+  "show_admin_link": true,
+  "admin_link_label": "Admin",
+  "footer_note": "DEK Audio Project — Tutti i diritti riservati."
+}

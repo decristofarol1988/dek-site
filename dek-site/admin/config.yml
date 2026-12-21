@@ -1,0 +1,112 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/img"
+public_folder: "/assets/img"
+locale: "it"
+
+collections:
+  - name: "content"
+    label: "Gestione Sito DEK"
+    files:
+      - name: "home"
+        label: "Home, Intro & Immagine Hero"
+        file: "data/home.json"
+        fields:
+          - { label: "Testo piccolo Intro", name: "intro_tag", widget: "string", default: "AUDIO SYSTEM // INITIALIZING" }
+          - { label: "Testo salto Intro", name: "intro_skip", widget: "string", default: "Clicca per entrare" }
+          - { label: "Immagine Hero", name: "hero_image", widget: "image", media_folder: "/assets/img", public_folder: "/assets/img" }
+          - { label: "Etichetta sopra il titolo Hero", name: "eyebrow", widget: "string", default: "HOUSE · TECHNO · TRIBAL" }
+          - { label: "Titolo principale Hero", name: "title", widget: "string", default: "DEK" }
+          - { label: "Sottotitolo Hero", name: "subtitle", widget: "text" }
+          - { label: "Testo pulsante principale", name: "cta_primary", widget: "string", default: "Esplora le tracce" }
+          - { label: "Testo pulsante secondario", name: "cta_secondary", widget: "string", default: "Scopri il progetto" }
+          - { label: "Etichetta sezione tracce (es. 01 // SELEZIONE)", name: "featured_kicker", widget: "string" }
+          - { label: "Titolo sezione tracce in Home", name: "featured_title", widget: "string" }
+          - { label: "Testo link tutte le tracce", name: "featured_link", widget: "string" }
+          - { label: "Numero massimo tracce in Home", name: "featured_limit", widget: "number", value_type: "int", min: 1, max: 12, default: 3 }
+          - { label: "Etichetta anteprima Bio (es. 02 // PROGETTO)", name: "bio_preview_kicker", widget: "string" }
+          - { label: "Testo link anteprima Bio", name: "bio_preview_link", widget: "string" }
+
+      - name: "settings"
+        label: "Menu, Testi, Bio & Contatti"
+        file: "data/settings.json"
+        fields:
+          - { label: "Titolo scheda browser", name: "site_title", widget: "string" }
+          - label: "Menu di navigazione (header e footer)"
+            name: "menu"
+            widget: "list"
+            hint: "Puoi rinominare, spegnere/accendere, eliminare col cestino, trascinare per riordinare o aggiungere un link esterno."
+            summary: "{{fields.label}} ({{fields.id}}) — Attivo: {{fields.enabled}}"
+            fields:
+              - { label: "Sezione", name: "id", widget: "select", options: ["home", "musica", "bio", "contatti", "link-esterno"] }
+              - { label: "Testo visibile nel menu", name: "label", widget: "string" }
+              - { label: "Mostra sul sito", name: "enabled", widget: "boolean", default: true }
+              - { label: "URL esterno (solo se Sezione = link-esterno)", name: "url", widget: "string", required: false, hint: "es. https://youtube.com/@DEK-dj" }
+
+          - label: "Etichette e scritte interfaccia"
+            name: "labels"
+            widget: "object"
+            fields:
+              - { label: "Stato player fermo", name: "standby", widget: "string" }
+              - { label: "Stato player attivo", name: "playing", widget: "string" }
+              - { label: "Titolo player vuoto", name: "player_empty_title", widget: "string" }
+              - { label: "Sottotitolo player vuoto", name: "player_empty_sub", widget: "string" }
+              - { label: "Etichetta sopra titolo Musica", name: "catalog_kicker", widget: "string" }
+              - { label: "Titolo pagina Musica", name: "catalog_title", widget: "string" }
+              - { label: "Testo filtro tutte le tracce", name: "catalog_all", widget: "string" }
+              - { label: "Placeholder barra di ricerca", name: "search_placeholder", widget: "string" }
+              - { label: "Parola singolare contatore", name: "track_singular", widget: "string" }
+              - { label: "Parola plurale contatore", name: "track_plural", widget: "string" }
+              - { label: "Testo quando manca il BPM", name: "no_bpm", widget: "string" }
+              - { label: "Avviso catalogo vuoto", name: "empty_tracks", widget: "string" }
+              - { label: "Avviso nessun risultato ricerca", name: "empty_filter", widget: "string" }
+              - { label: "Etichetta sopra titolo Bio", name: "bio_kicker", widget: "string" }
+              - { label: "Etichetta sopra titolo Contatti", name: "contact_kicker", widget: "string" }
+              - { label: "Avviso social non compilati", name: "empty_socials", widget: "string" }
+
+          - { label: "Titolo sezione Bio", name: "bio_title", widget: "string" }
+          - { label: "Frase d'apertura Bio", name: "bio_lead", widget: "text" }
+          - { label: "Testo Biografia", name: "bio_body", widget: "text" }
+          - label: "Schede informative Bio"
+            name: "stats"
+            widget: "list"
+            fields:
+              - { label: "Etichetta", name: "label", widget: "string" }
+              - { label: "Valore", name: "value", widget: "string" }
+
+          - { label: "Titolo sezione Contatti", name: "contact_title", widget: "string" }
+          - { label: "Testo Contatti", name: "contact_text", widget: "text" }
+          - { label: "Email di contatto", name: "email", widget: "string", required: false }
+          - label: "Link Social"
+            name: "socials"
+            widget: "object"
+            fields:
+              - { label: "Suno", name: "suno", widget: "string", required: false }
+              - { label: "YouTube", name: "youtube", widget: "string", required: false }
+              - { label: "Instagram", name: "instagram", widget: "string", required: false }
+              - { label: "TikTok", name: "tiktok", widget: "string", required: false }
+              - { label: "SoundCloud", name: "soundcloud", widget: "string", required: false }
+              - { label: "Spotify", name: "spotify", widget: "string", required: false }
+
+          - { label: "Mostra link Admin nel footer", name: "show_admin_link", widget: "boolean", default: true }
+          - { label: "Testo link Admin nel footer", name: "admin_link_label", widget: "string", default: "Admin" }
+          - { label: "Nota Footer", name: "footer_note", widget: "string" }
+
+      - name: "tracks"
+        label: "Tracce (Musica)"
+        file: "data/tracks.json"
+        fields:
+          - label: "Elenco Tracce"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.genre}} ({{fields.bpm}} BPM)"
+            fields:
+              - { label: "Titolo traccia", name: "title", widget: "string" }
+              - { label: "Genere", name: "genre", widget: "select", options: ["House", "Techno", "Tribal", "Tech House", "Dirty Dutch"] }
+              - { label: "BPM", name: "bpm", widget: "number", value_type: "int", min: 60, max: 220, default: 128 }
+              - { label: "Data uscita", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+              - { label: "Mostra in Home", name: "featured", widget: "boolean", default: false }
+              - { label: "File Audio (MP3)", name: "audio", widget: "file", media_folder: "/assets/audio", public_folder: "/assets/audio" }
+              - { label: "Cover personalizzata (opzionale)", name: "cover", widget: "image", required: false, media_folder: "/assets/img", public_folder: "/assets/img" }
