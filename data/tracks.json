@@ -35,6 +35,14 @@
       "featured": false,
       "audio": "assets/audio/Funny day.mp3",
       "cover": ""
+    },
+    {
+      "bpm": 128,
+      "featured": true,
+      "title": "Drum machine",
+      "genre": "Techno",
+      "date": "2026-12-21",
+      "audio": "/assets/audio/drum_machine.mp3"
     }
   ]
 }
