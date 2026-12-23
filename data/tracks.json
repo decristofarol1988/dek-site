@@ -43,6 +43,14 @@
       "genre": "Techno",
       "date": "2026-12-21",
       "audio": "/assets/audio/drum_machine.mp3"
+    },
+    {
+      "bpm": 128,
+      "featured": true,
+      "title": "Electric sonata",
+      "genre": "House",
+      "date": "2026-12-23",
+      "audio": "/assets/audio/electric-sonata.mp3"
     }
   ]
 }
